@@ -23,7 +23,7 @@ tags: [Group, Religion]
 The **Fatebreaker Rebels** were a movement of mortals who rejected divine prophecy and the rule of gods. They followed [[Aethryn]] during the [[Onyx Blight]] War, believing that mortals must forge their own destiny rather than submit to the decrees of higher powers.
 
 **Origins:**
-The Fatebreaker movement began when [[Aethryn Vaelcor]] was born under a prophecy of doom. Rather than accept his fate, Aethryn trained relentlessly and defied the gods' decree. When the [[Onyx Blight]] ravaged [[Vigrheim]], others who had also been burdened by prophecy flocked to his cause.
+The Fatebreaker movement began when [[Aethryn]] was born under a prophecy of doom. Rather than accept his fate, Aethryn trained relentlessly and defied the gods' decree. When the [[Onyx Blight]] ravaged [[Vigrheim]], others who had also been burdened by prophecy flocked to his cause.
 
 **Beliefs:**
 - Fate is a lie told by gods to control mortals.

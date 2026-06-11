@@ -90,7 +90,7 @@ FIRST TAB
 ## In Art
 #### Many artists paint [[Jormangundr]] as a hero due to his last act.
 
-#### According to the old [[Galdr texts]], [[Vigrheim]] is not merely an island — it is a living soul, a remnant of [[jormangundr|the World‑Serpent]]’s final heartbeat. When [[Jormangundr]] died, its spirit did not vanish. It seeped into the land, the rivers, the forests, and even the hearts of mortals.
+#### According to the old [[Galdr Texts]], [[Vigrheim]] is not merely an island — it is a living soul, a remnant of [[Jormangundr|the World‑Serpent]]'s final heartbeat. When [[Jormangundr]] died, its spirit did not vanish. It seeped into the land, the rivers, the forests, and even the hearts of mortals.
 #### This lingering essence is called The [[Threefold Breath]].
 
       </div>

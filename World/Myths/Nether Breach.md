@@ -10,7 +10,7 @@ layout:
     above: Related Locations
 Date of Setting: "Before the First Age"
 Related Locations: ["[[Vigrheim]]", "[[The Nether]]"]
-Related Species: ["[[Humans]]", "[[Nether Creatures]]"]
+Related Species: ["Humans", "Nether Creatures"]
 ---
 
 # The Nether Breach
@@ -27,7 +27,7 @@ Related Species: ["[[Humans]]", "[[Nether Creatures]]"]
 
 ## Summary
 
-Before the First Age, a rift tore open between [[Vigrheim]] and [[The Nether]] — a fiery, hellish realm of flame, ash, and twisted creatures. Unlike the dimensional rifts created in [[Arc 3 (Cosmic Collapse)|Arc 3]] by [[The Snake's Eye]], the Nether Breach was a natural calamity, a rupture in the fabric of reality that allowed Nether creatures to cross into the mortal world.
+Before the First Age, a rift tore open between [[Vigrheim]] and [[The Nether]] — a fiery, hellish realm of flame, ash, and twisted creatures. Unlike the dimensional rifts created in [[Arc 3 (Cosmic Collapse)|Arc 3]] by [[The Snake’s Eye]], the Nether Breach was a natural calamity, a rupture in the fabric of reality that allowed Nether creatures to cross into the mortal world.
 
 The Breach brought creatures of fire and ruin — Blaze, Ghasts, Magma Cubes, and Piglins — into Vigrheim. Some were hostile, others merely lost. The event became legend, recorded only in fragmented Nether-era journals and oral traditions.
 
@@ -37,7 +37,7 @@ The Nether Breach eventually sealed itself, but not before leaving a lasting mar
 
 ## Legacy
 
-The Nether Breach is referenced in [[The Drifter's Vow]], where scholars debate whether [[The Drifter]] himself was Nether-touched. The "First Nether Breach" implies there may have been subsequent breaches, though none are recorded. The event remains a shadowy chapter in pre-history, known only through myth and fragmented journals.
+The Nether Breach is referenced in [[The Drifter’s Vow]], where scholars debate whether [[The Drifter]] himself was Nether-touched. The "First Nether Breach" implies there may have been subsequent breaches, though none are recorded. The event remains a shadowy chapter in pre-history, known only through myth and fragmented journals.
 
 ## The Nether
 

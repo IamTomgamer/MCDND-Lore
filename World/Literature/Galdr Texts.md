@@ -85,7 +85,7 @@ SECOND TAB
 <!--- CONTENT IN SECOND TAB --->
 
 ## Clauses
-#### The [[Galdr texts]] are a collection of promises, stories and laws, written by people who either saw it happen or were influenced by the gods
+#### The [[Galdr Texts]] are a collection of promises, stories and laws, written by people who either saw it happen or were influenced by the gods
 
 ## Legal Status
   #### The laws of most, if not all kingdoms are loosely based on these texts
@@ -94,7 +94,7 @@ SECOND TAB
 #### Anyone can read the Galdr Texts, as they are accessable through libraries & bookstores.
 
 ## References
-#### The [[Galdr texts]] does not reference other literature, although other literature does reference the [[Galdr texts]]
+#### The [[Galdr Texts]] does not reference other literature, although other literature does reference the [[Galdr Texts]]
 
       </div>
     </div>

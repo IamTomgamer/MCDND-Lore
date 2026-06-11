@@ -11,8 +11,8 @@ layout:
 image: The Drifter.png
 Date of Birth: Unknown — presumed pre‑Nether Breach
 Telling / Related Prose: "[[The Drifter’s Vow]]"
-Related People: "[[The Black Preacher]]"
-Related Ethnicities: "[[Outlander]]"
+Related People: "[[Blackwater Town|The Black Preacher]]"
+Related Ethnicities: "Outlander"
 Related Species: [Human]
 Related Locations: ["[[Blackwater Town]]", "[[Hill of Poor Souls]]"]
 Related Organization: "[[Church of the Black Tongue]] (enemy)"
@@ -171,11 +171,11 @@ SECOND TAB
 ## Summary
 [[The Drifter]] is a mythic wanderer whose vow of vengeance reshaped the frontier.
 He is feared by the corrupt and revered by the downtrodden.
-His legend centers on the destruction of [[Blackwater Town]] and the hanging of [[The Black Preacher]] of the [[Church of the Black Tongue]].
+His legend centers on the destruction of [[Blackwater Town]] and the hanging of the Black Preacher of the [[Church of the Black Tongue]].
 
 ## Historical Basis
 Fragments of Nether‑era journals reference a burning town and a bell that rang without wind.
-Whether [[the Drifter]] was a man or a spirit of the [[Hill of Poor Souls]] remains debated.
+Whether [[The Drifter]] was a man or a spirit of the [[Hill of Poor Souls]] remains debated.
 
 ## Spread / Apocrypha
 His story is told across frontier settlements, often as a warning:

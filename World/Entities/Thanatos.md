@@ -28,4 +28,4 @@ Alias: Dead King
 
 Thanatos was sealed away before the First Age by [[Jormangundr]], the God of Rebirth. Jormangundr sacrificed himself to imprison Thanatos, and the [[Threefold Breath]] was a fortunate side-effect of Jormangundr's dying breath — not the intended seal, but a lingering blessing that made Thanatos's return more difficult.
 
-[[Thanatos]] is believed to need the [[Threefold Breath]] to be purged so he may rule once more. However, only [[The Snake's Eye]] is powerful enough to accomplish this, which is why [[The Children of Thanatos]] sought it out rather than attempting to purge the Breath directly.
+[[Thanatos]] is believed to need the [[Threefold Breath]] to be purged so he may rule once more. However, only [[The Snake’s Eye]] is powerful enough to accomplish this, which is why [[The Children of Thanatos]] sought it out rather than attempting to purge the Breath directly.

@@ -155,7 +155,6 @@ THIRD TAB
 ## Items
 - [[Ember Crown]]
 - [[EmberGrave]]
-- [[The Serpent’s Heart-Eye]]
 - [[The Snake’s Eye]]
 
 

@@ -104,7 +104,7 @@ Warrior, Blight‑slayer, reluctant king.
 He could not save his homeland from the Blight.
 
 ## Mental Trauma
-Carries the voices of thousands bound within [[Embergrave]]
+Carries the voices of thousands bound within [[EmberGrave]]
 
 ## Intellectual Characteristics
 Strategic, introspective, philosophical, unyielding
@@ -334,13 +334,13 @@ FOURTH TAB
 - Ember‑Blooded.
 
 ## Reign
-Ruled briefly during [[the Blight War]]; remembered for sacrifice.
+Ruled briefly during the Blight War; remembered for sacrifice.
 
 ## Wealth
 None; renounced mortal possessions.
 
 ## Contacts, Relations, & Other Affiliations
-- [[Fatebreaker rebels]]
+- [[Fatebreaker Rebels]]
 - [[Onyx Cults]].
 
 ## Family Ties
@@ -414,7 +414,7 @@ FIFTH TAB
 [[EmberGrave]], [[Ember Crown]]
 
 ## Holy Books & Codes
-[[The Fatebreaker Canticles]] (written by followers).
+The Fatebreaker Canticles (written by followers).
 
 
 

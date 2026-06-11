@@ -35,10 +35,10 @@ Before the First Age, [[Jormangundr]] — the God of Rebirth — sacrificed hims
 The [[Threefold Breath]] was a fortunate side-effect of Jormangundr's dying breath — not the intended seal, but a lingering blessing that grants every mortal born on [[Vigrheim]] three lives. After the Third Breath is spent, the soul passes beyond the Veil. [[The Children of Thanatos]] believe it to be a curse, preventing [[Thanatos]] from returning.
 
 ### [[Nether Breach]]
-Before the First Age, a rift tore open between [[Vigrheim]] and [[The Nether]] — a fiery primordial realm of chaos (comparable to Muspelheim in Norse mythology). The Breach brought Nether creatures into Vigrheim before sealing itself. The event became legend, recorded only in fragmented Nether-era journals and referenced in [[The Drifter's Vow]].
+Before the First Age, a rift tore open between [[Vigrheim]] and [[The Nether]] — a fiery primordial realm of chaos (comparable to Muspelheim in Norse mythology). The Breach brought Nether creatures into Vigrheim before sealing itself. The event became legend, recorded only in fragmented Nether-era journals and referenced in [[The Drifter’s Vow]].
 
 ### [[Galdr Texts]]
-The ancient [[Galdr Texts]] are written by unknown authors, compiling stories of gods, heroes, laws, and promises. These texts become the foundation for many kingdoms' legal systems and preserve the myths of the [[Threefold Breath]], [[Legend of the GraveCrown|the GraveCrown]], and [[The Drifter's Vow]].
+The ancient [[Galdr Texts]] are written by unknown authors, compiling stories of gods, heroes, laws, and promises. These texts become the foundation for many kingdoms' legal systems and preserve the myths of the [[Threefold Breath]], [[Legend of the GraveCrown|the GraveCrown]], and [[The Drifter’s Vow]].
 
 ### [[Legend of the GraveCrown]]
 During the Age of Myths, [[Aethryn]] the Grave-Crowned — a mortal born under a prophecy of doom — defied the gods' decree when the [[Onyx Blight]] ravaged the land. Aethryn resisted the Blight's corruption, invoked the forbidden Grave-Thief Rite, and awakened the soul-reclaiming blade [[EmberGrave|Embergrave]]. He forged the [[Ember Crown]] from reclaimed souls and shattered a divine seal beneath the Altar of Runes, ending the Blight but binding himself in eternal slumber. Some sects believe Aethryn will awaken when fate fractures again.
@@ -218,7 +218,7 @@ years: 4959-End of campaign.
 ### [[Arc 3 (Cosmic Collapse)|ARC 3 — The Cosmic Collapse]] (Start of Third Age, 4959)
 The [[Orc Chief]] [[Orc Chief]] uses [[The Snake’s Eye]] to gain more power to beat [[The Party]]. Unknowingly, the Eye's power strains the boundaries between dimensions, creating multiple rifts that tear open across [[Vigrheim]]:
 
-- **[[The Brass Continuum]]** — A mechanical, clockwork dimension of precise order and industry, inhabited by [[The Gearwright Assemly]].
+- **[[The Brass Continuum]]** — A mechanical, clockwork dimension of precise order and industry, inhabited by [[The Gearwright Assembly]].
 - **[[The Skyloom Archipelago]]** — A skyborne realm of floating islands and aeronautics, watched over by [[The Flying Wardens]].
 - **[[The Ironfront Expanse]]** — A brutal, war-torn dimension of industry and conflict, ruled by [[The Overlord]].
 - **[[The Verdant Homelands]]** — A lush, nature-infused dimension of farming and growth, connected to the land itself.

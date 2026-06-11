@@ -36,7 +36,7 @@ Before the First Age, Jormangundr sacrificed himself to seal Thanatos away. The 
 According to ancient myth, the World‑Serpent [[Jormangundr]] once encircled [[Vigrheim]], binding the island together with its breath and its gaze. When it sacrificed itself, its body fell into what is now Lake [[Jorman]], and its two eyes crystallized into artifacts of immense power.
 
 These eyes became known as:
-- [[The Snake's Eye]] (Left Eye)
+- [[The Snake’s Eye]] (Left Eye)
 - The Serpent's Heart-Eye (Right Eye — rumored to exist, but does not)
 
 Only the left eye has been confirmed to exist.

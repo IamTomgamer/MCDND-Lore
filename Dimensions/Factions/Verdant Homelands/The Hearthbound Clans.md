@@ -15,4 +15,4 @@ Life in the Verdant Homelands is slow, communal, and deeply tied to the land. Th
 When the rifts opened, the Homelands didn't panic. They simply gathered their tools, sharpened their scythes, and prepared to defend their way of life if necessary. They have no desire to expand or conquer — they only wish to be left alone to tend their fields.
 
 ## **Relations:**
-Peaceful and welcoming to those who approach with good intentions. They will trade food and supplies with anyone, but will defend themselves fiercely if threatened. They have no alliance with the [[Overlord]] or any other warlike faction.
+Peaceful and welcoming to those who approach with good intentions. They will trade food and supplies with anyone, but will defend themselves fiercely if threatened. They have no alliance with the [[The Overlord]] or any other warlike faction.
