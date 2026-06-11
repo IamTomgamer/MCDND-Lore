@@ -13,7 +13,7 @@ City of Origin: City [[Vardalund]]
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->
@@ -22,4 +22,10 @@ City of Origin: City [[Vardalund]]
 
 
 
-[[Skjolheim]] is a very Isolating [[Lists#Kingdoms|Kingdom]], located in [[Vardalund]], letting barely anyone in.
+[[Skjolheim]] is a very Isolating Kingdom, located in [[Vardalund]], letting barely anyone in.
+
+**Reason for Isolation:**
+Long ago, Skjolheim attempted to fight a god — a deity whose name has been stricken from their records. They lost, and the devastation was catastrophic. The kingdom retreated behind its walls, sealing its borders and erasing the failed god's name from history. Since then, they have trusted no outsiders and kept to themselves, believing that isolation is the only path to survival.
+
+**In the Third Age:**
+The dimensional rifts of [[Arc 3 (Cosmic Collapse)|Arc 3]] have strained Skjolheim's isolationist policies. Some within the kingdom argue that they cannot hide from threats that can cross between worlds. Others insist on sealing the borders even tighter.

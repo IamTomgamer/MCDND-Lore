@@ -79,7 +79,7 @@ FIRST TAB
 #### The [[Threefold Breath]] is the reason why people from [[Varnheim]] have three lives.
 
 ## Historical Basis
-#### [[Jormangundr]]'s last breath caused the [[Threefold Breath]]
+#### [[Jormangundr]]'s last breath caused the [[Threefold Breath]] as a fortunate side-effect. Jormangundr, the God of Rebirth, sacrificed himself before the First Age to seal [[Thanatos]], the God of Death. The Threefold Breath was not the intended seal — it was a lingering blessing from the World-Serpent's dying breath that made Thanatos's return far more difficult.
 
 ## Spread
 #### Everyone knows about this Myth

@@ -15,6 +15,11 @@ image:
   ]
 tags: [ Race, Creatures ]
 Type: Creatures
+layout:
+  - type: header
+    text: Note
+    above: Origin
+Origin: "Alshanex's Familiars — a Minecraft mod"
 ---
 
 <div style="top: -24px; margin-bottom: -20px; display: flow-root; position: relative;">
@@ -26,7 +31,7 @@ Type: Creatures
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->

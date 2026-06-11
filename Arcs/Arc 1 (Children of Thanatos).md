@@ -2,7 +2,7 @@
 title: Arc 1
 subtitle: The Children of Thanatos
 Plot: The cult [[The Children of Thanatos]] wants to revive [[Thanatos]] to rule once more. to do that, they'll need to get rid of the [[Threefold Breath]]
-tags: [Arc]
+tags: [Arc, Second Age]
 ---
 # Summary
 The cult [[The Children of Thanatos]] wants to revive [[Thanatos]] to rule once more, because they believe he will give them power for reviving him. the only things in their way are:
@@ -17,7 +17,7 @@ After a while, a wounded man appears at the gates. A caravan of wounded people f
 
 [[Bjarnfell]] has fallen to [[The Children of Thanatos]], and they're almost at Esheim.
 
-[[The Party]] has now (probably) bought (or stolen) weapons, and they're gonna fight [[The Children of Thanatos|the cult]] except they're getting beaten, and they have to run.
+  [[The Party]] has now (probably) bought (or stolen) weapons, and they're gonna fight [[The Children of Thanatos|the cult]].
 
 The DM will lead [[The Party]] out of [[Esheim]] and into a smaller town, which will be ignored by [[The Children of Thanatos]] because of its size.
 

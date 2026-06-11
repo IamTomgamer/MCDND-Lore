@@ -1,88 +1,43 @@
 ---
 title: Orc Chief
 subtitle: Hrungvarr
-image: "Orc Chief.jpeg"
+image: [ Hrungvarr1.png, Hrungvarr2.png, Hrungvarr3.png ]
 tags: [ Character ]
 layout:
   - type: header
     text: Presentation
     above: Eyes
-  - type: columns
-    keys:
-      [
-        Eyes,
-        Skin/Feather/Fur Pigmentation,
-        Hair,
-        Height,
-        Weight,
-        Sex,
-        Gender,
-        Presentation,
-        Pronouns,
-        Age
-      ]
   - type: header
     text: Origin
     above: Species
-  - type: columns
-    keys: [ Species, Ethnicity, Secondary Ethnicities/Cultures, Family ]
   - type: header
     text: Current State
     above: Religious Belief/Deity
-  - type: columns
-    keys:
-      [
-        Religious Belief/Deity,
-        Current Status,
-        Current Location,
-        Current Vehicle (currently on board),
-        Current Residence,
-        "Affiliated Organization, Primary",
-        "Affiliated Organization, Extended",
-        Conditions,
-        Alignment,
-        Related Prose Articles (seen at..)
-      ]
   - type: header
     text: Birth
     above: Birth Date
-  - type: columns
-    keys: [ Birth Date, Year of Birth, Place of Birth, Circumstances of Birth ]
   - type: header
     text: Death
     above: Death Date
-  - type: columns
-    keys: [ Death Date, Year of Death, Place of Death, Circumstances of Death ]
   - type: header
     text: Naming
     above: Honorific / Title / Prefix
-  - type: columns
-    keys:
-      [
-        Honorific / Title / Prefix,
-        Given Name,
-        Middle Name,
-        Family Name,
-        Maiden Name,
-        Suffix,
-        Nickname / Alias
-      ]
-Eyes: "Brown Eyes"
-Skin/Feather/Fur Pigmentation: "Green Skin"
-Hair: "Bald"
-Height: "3 meter"
-Weight: "515 kilo"
-Sex: "Male"
+Eyes: Brown Eyes
+Skin/Feather/Fur Pigmentation: Green Skin
+Hair: Bald
+Height: 3 meter
+Weight: 515 kilo
+Sex: Female
 Age: ""
-Species: "Orc"
-Current Status: "Alive"
+Species: Orc
+Current Status: Alive
 Current Location: "[[Bjarnfell]]"
-Alignment: "Vengeful"
+Alignment: Vengeful
 Year of Birth: "102"
 Place of Birth: "[[Bjarnfell]]"
-Honorific / Title / Prefix: "Chief"
-Given Name: "Hrungvarr"
-Family Name: "of [[Bjarnfell]]"
+Honorific / Title / Prefix: Chief
+Given Name: Hrungvarr
+Family Name: of [[Bjarnfell]]
 ---
 
 # Orc Chief Hrungvarr
@@ -126,7 +81,7 @@ FIRST TAB
       transform: translateY(-25px); margin-left: -1px; padding: 10px;">
 <!---------- FIRST TAB - CONTENT ---------->
 
-## Personal History
+## Personal Herstory
 #### Hrungvarr's parents were killed in [[Arc 1 (Children of Thanatos)|Arc 1]], when [[The Children of Thanatos]] conquered [[Bjarnfell]].
 ## Education
 #### [[Orc Chief|Hrungvarr]] was taught to fight with a battleaxe, and to lead.
@@ -135,7 +90,7 @@ FIRST TAB
 #### Chief of the [[Orcs]]
 
 ## Accomplishment & Achievement
-#### [[Orc Chief|Hrungvarr]] will die trying to restore his family and city, using [[The Snake’s Eye]]. (this will cause [[Arc 3 (Cosmic Collapse)|The Third Arc]])
+#### [[Orc Chief|Hrungvarr]] will die trying to restore Her family and city, using [[The Snake’s Eye]]. (this will cause [[Arc 3 (Cosmic Collapse)|The Third Arc]])
 
 ## Failures & Embarrassments
 #### Dying from using [[The Snake’s Eye]]
@@ -186,13 +141,13 @@ SECOND TAB
 <!---------- SECOND TAB - CONTENT ---------->
 
 ## General Physical Condition
-#### [[Orc Chief|Hrungvarr]] is a 3 Meters tall Orc man, has brown eyes, green skin, no hair  and weighs 515 kilos
+#### [[Orc Chief|Hrungvarr]] is a 3 Meters tall Orc woman, has brown eyes, green skin, no hair  and weighs 515 kilos
 
 ## Body Features
-#### A lot of fat, but a lot of muscle under that fat
+#### A lot of muscles
 
 ## Facial Features
-#### Scar on his eye due to [[Arc 1 (Children of Thanatos)|The First Arc]]'s [[The Children of Thanatos|Cult]] Conquering
+#### Scar on Hers eye due to [[Arc 1 (Children of Thanatos)|The First Arc]]'s [[The Children of Thanatos|Cult]] Conquering
 
 ## Identifiying Features
 #### Chief's helmet
@@ -249,16 +204,16 @@ THIRD TAB
 #### Revenge on [[The Children of Thanatos]] for conquering [[Bjarnfell]]
 
 ## Vices & Flaws
-#### Can't control his Rage
+#### Can't control Her Rage
 
 ## Hygiene
 #### Bad
 
 ## Presentation & Legacy
-#### Dead Ravagers. specifically their skulls, hides, bones, that stuff. He's also known as **"The Ravager Killer"**
+#### Dead Ravagers. specifically their skulls, hides, bones, that stuff. She's also known as **"The Ravager Killer"**
 <div class="gallery">
   <figure>
-    ![[RavagerSkull.png]]
+    ![[RavagerSkull.webp]]
     <figcaption>The Skull of a Ravager. Art by u/Wardni</figcaption>
   </figure>
 </div>
@@ -313,7 +268,7 @@ FOURTH TAB
 #### Leader of the [[Orcs]], Eats like a royal, lives like a royal caveman
 
 ## Contacts, Relations, & Other Affiliations
-#### All he has is his Tribe
+#### All he has is Her Tribe
 
 ## Family Ties
 #### Dead.
@@ -404,7 +359,7 @@ FIRST TAB
 #### Revenge
 
 ## Facial Feature
-#### A Scar across his eye
+#### A Scar across Her eye
 
 ## Speech Pattern
 #### Mostly talking with a rough, deep voice, grunting, etc.
@@ -416,7 +371,7 @@ FIRST TAB
 #### Angry, almost always
 
 ## Biography
-#### lost his parent to the conquering of [[Bjarnfell]] by [[The Children of Thanatos]] in [[Arc 1 (Children of Thanatos)|The First Arc]]
+#### lost Her parent to the conquering of [[Bjarnfell]] by [[The Children of Thanatos]] in [[Arc 1 (Children of Thanatos)|The First Arc]]
 
     </div>
   </details>

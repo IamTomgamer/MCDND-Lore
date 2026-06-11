@@ -79,31 +79,35 @@ FIRST TAB
 <!--- CONTENT IN FIRST TAB --->
 
 ## Conservation Status
-#### Is the species under protection? What measures are taken for its survival?
+Blightspawn are not protected. They are exterminated on sight by Blightward Orders due to extreme danger and infectious potential.
 
 ## Anatomy & Morphology
-#### Anatomy describes the physical design of the species, number of limbs, muscular and skeletal structure etc.
+Blightspawn retain the rough silhouette of their original species, but their bodies are hardened into onyx‑black stone, veined with ember‑glowing cracks. Their movements are heavy yet disturbingly smooth, guided by corrupted soul‑energy.
 
 ## Perception & Sensory / Extrasensory Capabilities
-#### Hearing, Sight, Echolocation, Magic, Psionic powers, or any other method which allows the species to receive information about the environment around it.
+They possess soul‑sense, ember‑vision, and whisper‑hearing. They detect life by spiritual resonance and are immune to illusions and most sensory manipulation.
 
 ## Genetics & Reproduction
-#### How the species reproduces, gestation method and period etc.
+Blightspawn do not reproduce biologically. They are created when a mortal succumbs to the Onyx Blight or when a Blightspawn kills a living being, corrupting the soul.
 
 ## Growth Rate & Stages
-#### How quickly does it grow and what are its life stages or transformations that it might experience.
+1. Infection  
+2. Hardening  
+3. Soul Fracture  
+4. Blightspawn Emergence  
+5. Onyx Husk (rare, fully petrified)
 
 ## Ecology & Habitat
-#### Which is the optimal environment for this species, how does it interact with its place of habitation etc.
+They inhabit corrupted regions such as the Blightscar Wastes, mass graves, ruined temples, and areas near the Altar of Runes. They require no food, water, or rest.
 
 ## Biological Cycle
-#### How does the biology of the species get affected by the passing of time and seasonal changes. Hibernation, Leaves shedding etc.
+Unaffected by seasons or time. Their only cycle is the slow decay of their soul‑energy, which can take centuries.
 
 ## Dietary Needs & Habits
-#### What does it eat, how does it hunt or forage, store or protect its food sources.
+They do not eat. Instead, they feed on soul‑resonance, growing stronger near dying creatures, undead, or corrupted runes.
 
 ## Behavior & Psychology
-#### What is the generic behaviour exhibited by this species on members of its species, to its predators and predated species..
+Blightspawn exhibit pack‑like hunting behavior, aggression toward living beings, and fragmented memories that cause erratic actions. They sometimes mimic behaviors from their past lives.
 
       </div>
     </div>
@@ -129,27 +133,35 @@ SECOND TAB
 <!--- CONTENT IN SECOND TAB --->
 
 ## Biological Traits
-#### The biological traits of a species define variations between life span, life expectancy, height, weight averages and other traits that manifest to a groups or subgroups of the species like gender or role.
+Blightspawn are immensely strong, resistant to physical and magical damage, immune to poison, disease, and necrotic energy, but vulnerable to soul‑magic and runic cleansing.
 
 ## Geographic Distribution
+Found wherever the Onyx Blight has touched. Dormant clusters exist underground near corrupted leylines.
 
 ## Average Intelligence
+Low to moderate. They act on instinct but can follow simple commands from stronger Blightspawn or corrupted runes.
 
 ## Average Physique
+Massive, dense, stone‑like bodies with strength far exceeding their original species.
 
 ## Facial Characterics & Features
+Cracked stone faces, ember‑lit eyes, and mouths that do not move when they “speak” through soul‑echoes.
 
 ## Body Tint, Colouring & Markings
+Onyx black with ember cracks and occasional runic scars from failed cleansing attempts.
 
 ## Symbiotic and Parasitic Species
+None known, though corrupted flora often grows around dormant Blightspawn.
 
 ## Social Structure
+Pack‑based hierarchy:  
+Husks → Stalkers → Reapers → Onyx Lords (rare, extremely dangerous)
 
 ## Domestication
-#### If the species is domesticated, what is the process and which are the morphological and psychological traits that the process altered.
+Impossible. Attempts result in death or corruption.
 
 ## Uses, Byproducts, & Exploitation
-#### How is the species being used, examples would be grains as food staples, chickens as egg producers, hemp used in the production of linen, cows for meat and leather etc.
+Blightspawn shards (dangerous) can be used in runic wards, anti‑undead rituals, and soul‑binding experiments. Highly regulated by Blightward Orders.
 
       </div>
     </div>
@@ -175,48 +187,62 @@ THIRD TAB
 <!--- CONTENT IN THIRD TAB --->
 
 ## History
+Blightspawn first appeared during the early stages of the Onyx Blight. Entire villages were transformed, creating the first Blightspawn hordes.
 
 ## Naming Traditions
-#### Male and female firstnames, common lastnames and naming schemes and traditions.
+They do not name themselves. Blightwards classify them by behavior, strength, and degree of corruption.
 
 ## Major Organization
-#### Major political factions/states/kingdoms. Organized religious establishments, Hidden and/or illegal networks, plots and factions.
+None, though they gather around corrupted runes, dormant Blight nodes, or powerful Onyx Lords.
 
 ## Beauty Ideals
+None.
 
 ## Gender Ideals
+Gender is irrelevant; all biological traits are erased.
 
 ## Courtship Ideals
+None.
 
 ## Relationship Ideal
+None.
 
 ## Attained Technological Level
-#### Major discoveries, inventions and commonly used items.
+None. They do not use tools unless fused into their bodies during transformation.
 
 ## Major Language Groups & Dialects
+Communicate through soul‑echoes, ember pulses, and psychic resonance.
 
 ## Common Etiquette
+None.
 
 ## Dress Code
+None.
 
 ## Culture and Cultural Heritage
+Blightspawn have no culture — only instinct and corrupted memory fragments.
 
 ## Common Customs & Observed Traditions
+None.
 
 ## Taboos
+Avoid pure runes, cleansing flames, and areas of strong divine presence.
 
 ## Myths & Legends
+Some myths claim Blightspawn were once divine guardians twisted by a broken seal.
 
 ## Major Historical Figures
+Onyx Lords (rare, partially sapient Blightspawn), and the First Husk.
 
 ## Interspecies Relations
-#### The views of the species on other sapient/intelligent or otherwise species.
+Hostile to all living beings; neutral toward undead unless commanded by stronger Blightspawn.
 
       </div>
     </div>
   </details>
 </div>
 </div>
+
 
 ---
 # Footnotes

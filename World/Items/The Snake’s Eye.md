@@ -12,7 +12,7 @@ tags: [Artifact]
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->
@@ -28,8 +28,8 @@ tags: [Artifact]
 - Resonance with death magic  
 The Eye reacts strongly to necromancy, amplifying rituals and awakening dormant energies.
 - Memory of the body  
-It can restore a living being to its “original form,” mirroring the Chest Cavity reset phenomenon.
+It can restore a living being to its "original form," mirroring the [[Threefold Breath]]'s respawn phenomenon — when someone dies and is reborn through the Breath, their organs and body are fixed and regenerated. The Eye can replicate this effect.
 - Reality pressure  
-When misused, the Eye strains the boundaries between life and death, causing instability in the world’s magical fabric.
-- Serpent’s Sight  
+When misused, the Eye strains the boundaries between life and death, causing instability in the world's magical fabric.
+- Serpent's Sight  
 Some claim the Eye can reveal hidden truths or past events, though this remains unproven.

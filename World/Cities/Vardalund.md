@@ -14,7 +14,7 @@ Coördinates: "1348, 97, -1611"
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->

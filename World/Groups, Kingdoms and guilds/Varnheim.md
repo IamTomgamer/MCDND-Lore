@@ -12,7 +12,7 @@ tags: [Kingdom, Group]
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->
@@ -23,4 +23,6 @@ tags: [Kingdom, Group]
 
 [[Varnheim]] is a kingdom, originating from the city [[Skeldgard]].
 
-The king of [[Varnheim]] is a very high ranking individual in [[The Children of Thanatos]]
+The king of [[Varnheim]] was a very high ranking individual in [[The Children of Thanatos]]. During the cult's reign, word spread of the king's involvement with the cult, and a protest erupted. The king was killed during that protest by the angry people of Varnheim.
+
+After the king's death and the disbanding of [[The Children of Thanatos]], a new ruler was installed. The kingdom has since been recovering from the scandal and working to distance itself from the cult's legacy.

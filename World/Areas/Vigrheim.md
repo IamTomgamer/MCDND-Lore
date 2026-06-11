@@ -11,7 +11,7 @@ type: Island
 </td><td style="font-weight: bold; width: 33.33%; padding: 0; text-align: center; border: 0;">
 
 <!---MIDDLE--->
-[[Lists]]
+[[Main]]
 </td><td style="width: 33.33%; padding: 0; text-align: right; border: 0;">
 
 <!---RIGHT--->
@@ -21,4 +21,4 @@ type: Island
 
 
 [[Vigrheim]] is the main island where this story takes place.
-It contains every [[Lists#cities|city]] and [[Lists#kingdoms|kingdom]] in the story
+It contains most of the cities and kingdoms in the story
