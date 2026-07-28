@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "type": "graph",
+      "ctime": 1783534618705,
+      "title": "Graph With Groups",
+      "options": {
+        "collapse-filter": true,
+        "search": "",
+        "showTags": true,
+        "showAttachments": false,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": false,
+        "colorGroups": [
+          {
+            "query": "tag:#Item  ",
+            "color": {
+              "a": 1,
+              "rgb": 6059222
+            }
+          },
+          {
+            "query": "tag:#Group  ",
+            "color": {
+              "a": 1,
+              "rgb": 14069084
+            }
+          },
+          {
+            "query": "tag:#Character  ",
+            "color": {
+              "a": 1,
+              "rgb": 16743168
+            }
+          },
+          {
+            "query": "tag:#Location  ",
+            "color": {
+              "a": 1,
+              "rgb": 57855
+            }
+          },
+          {
+            "query": "tag:#Dimension  ",
+            "color": {
+              "a": 1,
+              "rgb": 16711680
+            }
+          }
+        ],
+        "collapse-display": false,
+        "showArrow": true,
+        "textFadeMultiplier": -3,
+        "nodeSizeMultiplier": 3.65398871527778,
+        "lineSizeMultiplier": 1.70377170138889,
+        "collapse-forces": false,
+        "centerStrength": 0,
+        "repelStrength": 20,
+        "linkStrength": 0.498567708333333,
+        "linkDistance": 500,
+        "scale": 0.2981903118038764,
+        "close": false
+      }
+    }
+  ]
+}

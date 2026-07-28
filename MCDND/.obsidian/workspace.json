@@ -1,0 +1,249 @@
+{
+  "main": {
+    "id": "c8bb1bca5a3b4f3e",
+    "type": "split",
+    "children": [
+      {
+        "id": "df7ba4b8a5e73f8c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bd03b49c3504fa71",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3f29f6e137ff4c2f",
+    "type": "split",
+    "children": [
+      {
+        "id": "09c457790c115353",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a949fce32ceb59a6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "8dad9e8d73de5cc9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "8c3857340ac84bd8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "4be492e0e5d8697b",
+    "type": "split",
+    "children": [
+      {
+        "id": "f8cbc7752bda606d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b013393ac2c45b72",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "594a6a847e27ad3d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "World/The End.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from The End"
+            }
+          },
+          {
+            "id": "e1e162bdbfbb4ce9",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "b814d5370e4b593d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "4758f4d7339ae926",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "World/The End.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of The End"
+            }
+          },
+          {
+            "id": "1c9f6f5cf8366a82",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_nodes",
+              "state": {},
+              "icon": "ag-node-list",
+              "title": "Juggl nodes"
+            }
+          },
+          {
+            "id": "b364b22321730bfc",
+            "type": "leaf",
+            "state": {
+              "type": "juggl_style",
+              "state": {},
+              "icon": "ag-style",
+              "title": "Juggl style"
+            }
+          },
+          {
+            "id": "0e456c00417d1b5f",
+            "type": "leaf",
+            "state": {
+              "type": "syncthing-view",
+              "state": {},
+              "icon": "refresh-cw",
+              "title": "Syncthing controller"
+            }
+          }
+        ],
+        "currentTab": 7
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "syncthing-manager:Open Syncthing manager": false,
+      "syncthing-integration:Open Syncthing conflict manager modal": false,
+      "juggl:Juggl global graph": false,
+      "3d-graph:3D Graph": false
+    }
+  },
+  "active": "bd03b49c3504fa71",
+  "lastOpenFiles": [
+    "Inspiration/Music/Fall Out Boy/Love From The Other Side.md",
+    "Main.md",
+    "Untitled.base",
+    "Dimensions/Factions/Skyloom Archipelago/The Flying Wardens.md",
+    "Dimensions/Factions/Verdant Homelands/The Hearthbound Clans.md",
+    "Dimensions/Factions/Ironfront Expanse/The Overlord.md",
+    "Inspiration/Music/Hatchrr/Ash and Envy.md",
+    "Inspiration/Music/Sabaton/To Hell and Back.md",
+    "Inspiration/Music/STIM/unalive.md",
+    "Inspiration/Music/STIM/afterlife.md",
+    "World/Myths/Gods/Pyranthos.md",
+    "Inspiration/Music/Home Free/Skull and Bones.md",
+    "World/Myths/Gods/Zelphira.md",
+    "World/Myths/Gods/Chthonara.md",
+    "World/Myths/Gods/Aetherion.md",
+    "World/Entities/Orc Chief.md",
+    "World/Areas/the Scorched Vale.md",
+    "World/Myths/Gods/Chtonara.md",
+    "World/Myths/Gods/Jormangundr 1.md",
+    "World/Myths/Prophecies/The Fall of the Fire‑Crowned One.md",
+    "World/Myths/Prophecies",
+    "World/Myths/Gods/Thanatos.md",
+    "Inspiration/Music/Sail North/Tale of The Shadow.md",
+    "World/Images/DeadKingDead.jpg",
+    "World/Areas/Vimur.md",
+    "World/Myths/Gods/Jormangundr.md",
+    "World/Areas/Strandholt.md",
+    "World/Areas/Vigrheim.md",
+    "World/Myths/Untitled 1.base",
+    "Untitled.canvas"
+  ]
+}

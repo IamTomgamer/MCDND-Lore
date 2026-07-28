@@ -1,0 +1,13 @@
+{
+  "configuration": {
+    "url": {
+      "protocol": "http",
+      "ip_address": "localhost",
+      "port": 8384
+    }
+  },
+  "devMode": false,
+  "api_key": "sSoJhAHLFSnsvbZKLV34tPNnQoENXfou",
+  "gui_username": "Tom",
+  "gui_password": "wvZntg94u2mVXwA64xKR"
+}

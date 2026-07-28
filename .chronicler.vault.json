@@ -14,8 +14,8 @@
       "clickEffects": "core",
       "textureOpacity": 0.3
     },
-    "headingFont": "\"Cinzel\", serif",
-    "bodyFont": "\"Spectral\", serif",
+    "headingFont": "\"Cinzel\", cursive",
+    "bodyFont": "\"Junicode\", serif",
     "fontSize": 100,
     "sidebarWidth": 300,
     "isTocVisible": false,
@@ -24,6 +24,9 @@
     "areLinkPreviewsEnabled": true,
     "areMapPreviewsEnabled": true,
     "showImages": true,
-    "showExternalFiles": false
+    "showExternalFiles": false,
+    "imageImportLocation": "folder",
+    "imageImportDir": "images",
+    "promptForImageName": false
   }
 }

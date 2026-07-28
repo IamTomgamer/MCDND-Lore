@@ -1,0 +1,565 @@
+{
+  "version": 1,
+  "activeFiles": {
+    "Untitled.base": {
+      "path": "Untitled.base",
+      "status": "pending",
+      "lastLocalEdit": 1783585327422
+    },
+    "Lore-Gaps.md": {
+      "path": "Lore-Gaps.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226204
+    },
+    "Main.md": {
+      "path": "Main.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226204
+    },
+    "Arcs/Arc 1 (Children of Thanatos).md": {
+      "path": "Arcs/Arc 1 (Children of Thanatos).md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226221
+    },
+    "Arcs/Arc 3 (Cosmic Collapse).md": {
+      "path": "Arcs/Arc 3 (Cosmic Collapse).md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226221
+    },
+    "Arcs/Arc 2 (Orc War).md": {
+      "path": "Arcs/Arc 2 (Orc War).md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226221
+    },
+    "Arcs/Arc 4 (Peace).md": {
+      "path": "Arcs/Arc 4 (Peace).md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226221
+    },
+    "Dimensions/The Brass Continuum.md": {
+      "path": "Dimensions/The Brass Continuum.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226210
+    },
+    "Dimensions/The Ironfront Expanse.md": {
+      "path": "Dimensions/The Ironfront Expanse.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226210
+    },
+    "Dimensions/The Skyloom Archipelago.md": {
+      "path": "Dimensions/The Skyloom Archipelago.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226210
+    },
+    "Dimensions/The Verdant Homelands.md": {
+      "path": "Dimensions/The Verdant Homelands.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226210
+    },
+    "World/The End.md": {
+      "path": "World/The End.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226214
+    },
+    "World/The Nether.md": {
+      "path": "World/The Nether.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226214
+    },
+    "World/Cities/Bjarnfell.md": {
+      "path": "World/Cities/Bjarnfell.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Cities/Blackwater Town.md": {
+      "path": "World/Cities/Blackwater Town.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Cities/Esheim.md": {
+      "path": "World/Cities/Esheim.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Cities/Skeldgard.md": {
+      "path": "World/Cities/Skeldgard.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Cities/Solstrand.md": {
+      "path": "World/Cities/Solstrand.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Cities/Vardalund.md": {
+      "path": "World/Cities/Vardalund.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Altar of Runes.md": {
+      "path": "World/Areas/Altar of Runes.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Hill of Poor Souls.md": {
+      "path": "World/Areas/Hill of Poor Souls.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Jorman.md": {
+      "path": "World/Areas/Jorman.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Ribspire Peaks.md": {
+      "path": "World/Areas/Ribspire Peaks.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Strandholt.md": {
+      "path": "World/Areas/Strandholt.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Vigrheim.md": {
+      "path": "World/Areas/Vigrheim.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/Vimur.md": {
+      "path": "World/Areas/Vimur.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Areas/the Scorched Vale.md": {
+      "path": "World/Areas/the Scorched Vale.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Entities/Aethryn.md": {
+      "path": "World/Entities/Aethryn.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Entities/Orc Chief.md": {
+      "path": "World/Entities/Orc Chief.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Entities/The Drifter.md": {
+      "path": "World/Entities/The Drifter.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Entities/the captain.md": {
+      "path": "World/Entities/the captain.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226233
+    },
+    "World/Groups, Kingdoms and guilds/Church of the Black Tongue.md": {
+      "path": "World/Groups, Kingdoms and guilds/Church of the Black Tongue.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/Fatebreaker Rebels.md": {
+      "path": "World/Groups, Kingdoms and guilds/Fatebreaker Rebels.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/Onyx Cults.md": {
+      "path": "World/Groups, Kingdoms and guilds/Onyx Cults.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/Skjolheim.md": {
+      "path": "World/Groups, Kingdoms and guilds/Skjolheim.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/The Children of Thanatos.md": {
+      "path": "World/Groups, Kingdoms and guilds/The Children of Thanatos.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/The Party.md": {
+      "path": "World/Groups, Kingdoms and guilds/The Party.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Groups, Kingdoms and guilds/Varnheim.md": {
+      "path": "World/Groups, Kingdoms and guilds/Varnheim.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Images/DeadKing.webp": {
+      "path": "World/Images/DeadKing.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Images/DeadKingDead.jpg": {
+      "path": "World/Images/DeadKingDead.jpg",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Images/Illagers.webp": {
+      "path": "World/Images/Illagers.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Images/RavagerSkull.webp": {
+      "path": "World/Images/RavagerSkull.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Items/Ember Crown.md": {
+      "path": "World/Items/Ember Crown.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Items/EmberGrave.md": {
+      "path": "World/Items/EmberGrave.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Items/The Snake’s Eye.md": {
+      "path": "World/Items/The Snake’s Eye.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226246
+    },
+    "World/Literature/Galdr Texts Content.md": {
+      "path": "World/Literature/Galdr Texts Content.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226248
+    },
+    "World/Literature/Galdr Texts.md": {
+      "path": "World/Literature/Galdr Texts.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226248
+    },
+    "World/Myths/Legend of the GraveCrown.md": {
+      "path": "World/Myths/Legend of the GraveCrown.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226235
+    },
+    "World/Myths/Nether Breach.md": {
+      "path": "World/Myths/Nether Breach.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226234
+    },
+    "World/Myths/The Drifter’s Vow.md": {
+      "path": "World/Myths/The Drifter’s Vow.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Myths/The Shadow.md": {
+      "path": "World/Myths/The Shadow.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Myths/Threefold Breath.md": {
+      "path": "World/Myths/Threefold Breath.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Sicknesses/Onyx Blight.md": {
+      "path": "World/Sicknesses/Onyx Blight.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Species/Alshanex's Familiars.md": {
+      "path": "World/Species/Alshanex's Familiars.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Species/BlightSpawn.md": {
+      "path": "World/Species/BlightSpawn.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Species/Illagers.md": {
+      "path": "World/Species/Illagers.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Species/Orcs.md": {
+      "path": "World/Species/Orcs.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "World/Timeline/Timeline.md": {
+      "path": "World/Timeline/Timeline.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226239
+    },
+    "Dimensions/Factions/Brass continuum/The Gearwright Assembly.md": {
+      "path": "Dimensions/Factions/Brass continuum/The Gearwright Assembly.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226266
+    },
+    "Dimensions/Factions/Ironfront Expanse/The Overlord.md": {
+      "path": "Dimensions/Factions/Ironfront Expanse/The Overlord.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226267
+    },
+    "Dimensions/Factions/Skyloom Archipelago/The Flying Wardens.md": {
+      "path": "Dimensions/Factions/Skyloom Archipelago/The Flying Wardens.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226267
+    },
+    "Dimensions/Factions/Verdant Homelands/The Hearthbound Clans.md": {
+      "path": "Dimensions/Factions/Verdant Homelands/The Hearthbound Clans.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226267
+    },
+    "Inspiration/Music/Bug Hunter/Bottle Rocket Astronaut.md": {
+      "path": "Inspiration/Music/Bug Hunter/Bottle Rocket Astronaut.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Fall Out Boy/Love From The Other Side.md": {
+      "path": "Inspiration/Music/Fall Out Boy/Love From The Other Side.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Hatchrr/Ash and Envy.md": {
+      "path": "Inspiration/Music/Hatchrr/Ash and Envy.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Poor man’s Poison/Hell’s Coming With Me.md": {
+      "path": "Inspiration/Music/Poor man’s Poison/Hell’s Coming With Me.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/STIM/Fury.md": {
+      "path": "Inspiration/Music/STIM/Fury.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/STIM/afterlife.md": {
+      "path": "Inspiration/Music/STIM/afterlife.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/STIM/unalive.md": {
+      "path": "Inspiration/Music/STIM/unalive.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Sabaton/To Hell and Back.md": {
+      "path": "Inspiration/Music/Sabaton/To Hell and Back.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Sail North/Tale of The Shadow.md": {
+      "path": "Inspiration/Music/Sail North/Tale of The Shadow.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/Tenacious D/Tribute.md": {
+      "path": "Inspiration/Music/Tenacious D/Tribute.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "Inspiration/Music/grandson/Blood Water.md": {
+      "path": "Inspiration/Music/grandson/Blood Water.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "World/Images/Alshanex's familiars/Archmage.png": {
+      "path": "World/Images/Alshanex's familiars/Archmage.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Bard.png": {
+      "path": "World/Images/Alshanex's familiars/Bard.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Cleric.png": {
+      "path": "World/Images/Alshanex's familiars/Cleric.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Druid.png": {
+      "path": "World/Images/Alshanex's familiars/Druid.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Hunter.png": {
+      "path": "World/Images/Alshanex's familiars/Hunter.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Illusionist.png": {
+      "path": "World/Images/Alshanex's familiars/Illusionist.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Alshanex's familiars/Mage.png": {
+      "path": "World/Images/Alshanex's familiars/Mage.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Alshanex's familiars/Necromancer.png": {
+      "path": "World/Images/Alshanex's familiars/Necromancer.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Alshanex's familiars/Plague Doctor.png": {
+      "path": "World/Images/Alshanex's familiars/Plague Doctor.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Alshanex's familiars/Scorcher.png": {
+      "path": "World/Images/Alshanex's familiars/Scorcher.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Alshanex's familiars/Summoner.png": {
+      "path": "World/Images/Alshanex's familiars/Summoner.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Archmage.png": {
+      "path": "World/Images/Backup/Archmage.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/BOSS_DeadKing-1024x576.webp": {
+      "path": "World/Images/Backup/BOSS_DeadKing-1024x576.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Bard.png": {
+      "path": "World/Images/Backup/Bard.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Cleric.png": {
+      "path": "World/Images/Backup/Cleric.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Druid.png": {
+      "path": "World/Images/Backup/Druid.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Hunter.png": {
+      "path": "World/Images/Backup/Hunter.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Illagersava.webp": {
+      "path": "World/Images/Backup/Illagersava.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Illusionist.png": {
+      "path": "World/Images/Backup/Illusionist.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Mage.png": {
+      "path": "World/Images/Backup/Mage.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Necromancer.png": {
+      "path": "World/Images/Backup/Necromancer.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Plague Doctor.png": {
+      "path": "World/Images/Backup/Plague Doctor.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Scorcher.png": {
+      "path": "World/Images/Backup/Scorcher.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226270
+    },
+    "World/Images/Backup/Summoner.png": {
+      "path": "World/Images/Backup/Summoner.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226271
+    },
+    "World/Images/Backup/sddefault.jpg": {
+      "path": "World/Images/Backup/sddefault.jpg",
+      "status": "pending",
+      "lastLocalEdit": 1784309226271
+    },
+    "World/Images/Backup/the-ravagers-skeleton-v0-v14ysdxh2zze1.webp": {
+      "path": "World/Images/Backup/the-ravagers-skeleton-v0-v14ysdxh2zze1.webp",
+      "status": "pending",
+      "lastLocalEdit": 1784309226271
+    },
+    "World/Images/Characters/Aethryn.png": {
+      "path": "World/Images/Characters/Aethryn.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226271
+    },
+    "World/Images/Characters/The Drifter.png": {
+      "path": "World/Images/Characters/The Drifter.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "World/Myths/Gods/Aetherion.md": {
+      "path": "World/Myths/Gods/Aetherion.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226268
+    },
+    "World/Myths/Gods/Chthonara.md": {
+      "path": "World/Myths/Gods/Chthonara.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226268
+    },
+    "World/Myths/Gods/Jormangundr.md": {
+      "path": "World/Myths/Gods/Jormangundr.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226268
+    },
+    "World/Myths/Gods/Pyranthos.md": {
+      "path": "World/Myths/Gods/Pyranthos.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Myths/Gods/Thanatos.md": {
+      "path": "World/Myths/Gods/Thanatos.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Myths/Gods/Zelphira.md": {
+      "path": "World/Myths/Gods/Zelphira.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Myths/Mythological beings/The Nemain.md": {
+      "path": "World/Myths/Mythological beings/The Nemain.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Myths/Prophecies/The Fall of the Fire‑Crowned One.md": {
+      "path": "World/Myths/Prophecies/The Fall of the Fire‑Crowned One.md",
+      "status": "pending",
+      "lastLocalEdit": 1784309226269
+    },
+    "World/Images/Characters/Orc Chief/Hrungvarr1.png": {
+      "path": "World/Images/Characters/Orc Chief/Hrungvarr1.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "World/Images/Characters/Orc Chief/Hrungvarr2.png": {
+      "path": "World/Images/Characters/Orc Chief/Hrungvarr2.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    },
+    "World/Images/Characters/Orc Chief/Hrungvarr3.png": {
+      "path": "World/Images/Characters/Orc Chief/Hrungvarr3.png",
+      "status": "pending",
+      "lastLocalEdit": 1784309226272
+    }
+  }
+}
