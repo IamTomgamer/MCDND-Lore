@@ -16,6 +16,7 @@ Related Species: [Humans]
 Related Locations: ["[[Hill of Poor Souls]]", "[[Blackwater Town]]"]
 Related Organization: "[[Church of the Black Tongue]]"
 Related Items: [The Hanging Bell, The Drifter’s Iron]
+Based On: "[[Hell’s Coming With Me]]"
 ---
 
 # The Drifter’s Vow

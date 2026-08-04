@@ -102,6 +102,9 @@ The calendar begins. Civilizations start to form across [[Vigrheim]].
 ### The [[Onyx Blight]] Emerges (Early First Age)
 The [[Onyx Blight]] first appears near the Altar of Runes. The Blight spreads through soul exposure, tainted stone, and corrupted undead. It turns flesh into onyx stone, blood into ember-heat, and souls into unstable echoes. The Blight War begins as the corruption threatens to consume all of [[Vigrheim]].
 
+### [[The Weakening of Thanatos]]
+Two foolish artists 
+
 ### Rise of [[Aethryn]] the Grave-Crowned
 [[Aethryn]], born under a prophecy of doom, rejects divine determinism. He trains relentlessly, becoming a warrior of unmatched precision. When the [[Onyx Blight]] ravages the land, he is the only mortal capable of resisting its corruption.
 

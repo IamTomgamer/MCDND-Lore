@@ -2,9 +2,9 @@
 title: Tribute
 subtitle: Song
 Inspiration for a: 
-Related myths: ["[[]]"]
-Related Characters: ["[[]]"]
-Related Items: ["[[]]"]
+Related myths: ["[[The Weakening of Thanatos]]"]
+Related Characters: ["[[The Two Foolish Artists]]"]
+Related Items: ["[[The Metal Stringed Instrument]]"]
 artists: "[Tenacious D](https://open.spotify.com/artist/1XpDYCrUJnvCo9Ez6yeMWh?si=f3a7b6812cd54e30)"
 tags: [Song, Inspiration]
 ---
