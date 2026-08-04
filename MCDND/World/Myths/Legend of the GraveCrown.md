@@ -19,7 +19,7 @@ Related Organization: [Fatebreaker Sects]
 Related Items: [Embergrave, the Memory‑Blade; The Ember Crown]
 ---
 
-# {{title}}
+# Legend of the GraveCrown
 
 ### Pronunciation
 ɡreɪvkraʊn
