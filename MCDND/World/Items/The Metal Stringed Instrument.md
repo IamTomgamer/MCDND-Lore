@@ -19,6 +19,7 @@ Dimensions: "~100 cm"
 Base Price: "Priceless; cannot be bought or sold"
 Creation Date: "First Age"
 Current Geographic Location: "Unknown"
+Related Myth: "[[The Weakening of Thanatos]]"
 
 ---
 
